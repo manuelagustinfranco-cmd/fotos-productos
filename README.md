@@ -9,4 +9,8 @@ Colección de imágenes de productos para uso en tienda online.
 
 ## Uso
 
-Las imágenes están organizadas por fecha de creación y son aptas para publicación en plataformas de ecommerce como Shopify, Mercado Libre, etc.
+Las imágenes están organizadas por fecha de creación y son aptas para publicación en plataformas de ecommerce como Shopify, Mercado Libre, entre otras.
+
+## Licencia
+
+Imágenes de uso interno. Todos los derechos reservados.
